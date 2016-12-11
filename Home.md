@@ -1,8 +1,8 @@
 Some introduction text
 
 ### Resources
-- Getting started
-- Documentation
+- [[Getting started Guide|Getting-Started-Guide]]
+- [[Documentation|Documentation]]
 - Supported boards
 - Configuration
 
