@@ -16,7 +16,7 @@ This guide covers
 ## Downloading the code repository
 On your machine, change to the desired directory and execute the following command:
 
-    git clone git@github.com:NetFPGA/NetFPGA-SUME-live.git
+    git clone git@github.com:fpgasystems/fpga-network-stack.git
 
 ## Installation
 Make sure that Xilinx Vivado HLS 2015.1 is in your PATH.
