@@ -1,5 +1,3 @@
-Some introduction text
-
 ### Resources
 - [[Getting started Guide|Getting-Started-Guide]]
 - [[Documentation|Documentation]]
@@ -15,7 +13,10 @@ TCP/IP Stack Architecture for Reconfigurable Hardware,* in FCCM’15, [Paper](ht
 
 ### Used by
 These are all the publications/projects we are aware of using the TCP/IP stack
+- Z. Istvan, D. Sidler, G. Alonso, *Caribou: Intelligent Distributed Storage*, in VLDB'17, [Paper](http://www.vldb.org/pvldb/vol10/p1202-istvan.pdf)
+- F. Abel, J. Weerasinghe, C. Hagleitner, B. Weiss, S Paredes, *An FPGA Platform for Hyperscalers*, in Hot Interconnects'17
 - Z. Istvan, D. Sidler, G. Alonso, *Consensus in a Box: Inexpensive Coordination in Hardware,* in NSDI'16, [Paper](https://www.usenix.org/system/files/conference/nsdi16/nsdi16-paper-istvan.pdf)
+- J. Weerasinghe, F. Abel, C. Hagleitner, A. Herkersdorf, *Disaggregated FPGAs: Network performance comparison against bare-metal servers, virtual machines and Linux containers*, in CloudCom'16
 - J. Weerasinghe, R. Polig, F. Abel, C. Hagleitner, *Network-Attached FPGAs for Data Center Applications,* in FPT'16
 - Z. Istvan, D. Sidler, G. Alonso, *Building a distributed key-value store with FPGA-based microservers,* in FPL'15
 
